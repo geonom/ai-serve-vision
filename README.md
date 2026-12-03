@@ -1,4 +1,4 @@
-# vision-serve -- faces in photos, as an ai-serve plugin
+# ai-serve-vision -- faces in photos, as an ai-serve plugin (vision-serve)
 
 Finds faces in photos and turns each into a vector for recognising the same person in other photos, for
 [ai-serve](https://github.com/geonom/ai-serve). ai-serve reaches it through its `vision` API: `GET /v1/vision/models`
@@ -21,9 +21,16 @@ pictures only -- calibrate them on your own photos. Vectors of different models 
 **Privacy:** photos and face vectors are biometric data. vision-serve stores and caches nothing; its log carries
 counts and times only. Keeping vectors is up to the app that asks.
 
-## Setup
+## Install in ai-serve
 
-It comes with ai-serve (`plugins/vision-serve`). By hand: `./setup.sh` (ONNX Runtime with CUDA when an NVIDIA GPU is
+From the dashboard (*Compute & models → Plugins → Image analysis → Install*: you see what its setup will do first), from
+the Playground page that needs it, with the setup offer (`./ai-serve setup --offers vision-faces`), or at the terminal:
+
+```bash
+./ai-serve plugin add https://github.com/geonom/ai-serve-vision   # clones into plugins/, runs setup.sh after you confirm
+```
+
+By hand: `./setup.sh` (ONNX Runtime with CUDA when an NVIDIA GPU is
 present, else the CPU build; then the models into `./models` or `VISION_MODELS_DIR`). Without a GPU, or when ai-serve's
 GPU manager has no room, it runs on the CPU (slower, never a failure).
 

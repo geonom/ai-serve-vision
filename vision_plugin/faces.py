@@ -2,7 +2,7 @@
 (similarity transform from the 5 landmarks), and describe it as a 512-number vector (AuraFace). Two vectors of the
 same person point the same way (cosine similarity); thresholds in app.py's catalog.
 
-Built for old material too (Tapestry: scanned b/w and sepia prints): every image is turned into 3-channel colour,
+Built for old material too (Family-App: scanned b/w and sepia prints): every image is turned into 3-channel colour,
 EXIF rotation applied first, large scans searched at up to DETECT_MAX_SIDE pixels (small faces in group photos).
 Pure image work, no HTTP; runs inside the worker process (worker.py). Tests: tests/test_faces.py."""
 from __future__ import annotations

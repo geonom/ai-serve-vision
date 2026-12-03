@@ -6,7 +6,7 @@ The models live in a worker process (worker.py), started on the first request af
 where there is room (POST /api/coordination/gpu-preflight without a GPU); a no means the CPU (slower, never a
 failure). Stopped after VISION_KEEP_ALIVE_S idle seconds or on `release`.
 
-Privacy (owner + Tapestry, 2026-10-25): images and face embeddings are biometric data. This plugin keeps nothing --
+Privacy (owner + Family-App, 2026-10-25): images and face embeddings are biometric data. This plugin keeps nothing --
 no files, no caches -- and logs only counts and times."""
 from __future__ import annotations
 
