@@ -38,3 +38,11 @@ Limits per request: 16 images, 40 MB and 120 megapixels each. Scanned black-and-
 work; EXIF rotation is applied.
 
 Tests: `.venv/bin/python -m pytest -q` (the fixtures are generated pictures, no real people).
+
+## Status
+
+- **Linux (NVIDIA):** through ai-serve on CUDA and on the CPU; from a fresh clone through the setup offer
+  `vision-faces`.
+- **Mac (Apple Silicon):** from a fresh copy through the setup offer and installed by a click in the dashboard; the
+  test photos gave the same faces as on Linux.
+- **Not tried:** AMD.
