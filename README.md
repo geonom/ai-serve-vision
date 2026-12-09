@@ -23,7 +23,7 @@ counts and times only. Keeping vectors is up to the app that asks.
 
 ## Install in ai-serve
 
-From the dashboard (*Compute & models → Plugins → Image analysis → Install*: you see what its setup will do first), from
+From the dashboard (*Apps & Services → Plugins → Image analysis → Install*: you see what its setup will do first), from
 the Playground page that needs it, with the setup offer (`./ai-serve setup --offers vision-faces`), or at the terminal:
 
 ```bash
